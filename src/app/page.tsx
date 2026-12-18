@@ -9,6 +9,7 @@ import { Savings } from "@/components/home/Savings";
 import { Testimonials } from "@/components/home/Testimonials";
 import { ToolsShowcase } from "@/components/home/ToolsShowcase";
 import { TrustBento } from "@/components/home/TrustBento";
+import { ThapsusHr } from "@/components/home/ThapsusHr";
 import { WhatWeBuild } from "@/components/home/WhatWeBuild";
 
 export const metadata: Metadata = pageMetadata({
@@ -27,6 +28,7 @@ export default function HomePage() {
       <OneSystem />
       <ToolsShowcase />
       <WhatWeBuild />
+      <ThapsusHr />
       <HowItWorks />
       <Savings />
       <TrustBento />

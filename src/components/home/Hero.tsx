@@ -16,7 +16,7 @@ export function Hero() {
       <HeroParallax>
         <div data-hero-copy className="wrap text-center">
           <p className="rise inline-flex items-center gap-2 text-[19px] font-semibold tracking-[-0.02em] md:text-[21px]" style={delay(0)}>
-            <Mark className="h-[1.05em] w-[1.1em]" />
+            <Mark small={false} className="h-[1.05em] w-[1.05em]" />
             Thapsus
           </p>
 
