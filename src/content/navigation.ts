@@ -1,5 +1,6 @@
 export const mainNav = [
   { href: "/solutions", label: "Solutions" },
+  { href: "/hr", label: "Thapsus-HR" },
   { href: "/how-it-works", label: "How it works" },
   { href: "/pricing", label: "Pricing" },
   { href: "/work", label: "Work" },
@@ -18,6 +19,15 @@ export const footerNav = [
       { href: "/solutions#portals", label: "Client portals" },
       { href: "/solutions#erp", label: "ERP & operations" },
       { href: "/solutions", label: "All solutions" },
+    ],
+  },
+  {
+    title: "Thapsus-HR",
+    links: [
+      { href: "/hr", label: "About Thapsus-HR" },
+      { href: "/hr#tour", label: "Product tour" },
+      { href: "https://hr.thapsus.org/signup", label: "Sign up" },
+      { href: "https://hr.thapsus.org/pricing", label: "Pricing" },
     ],
   },
   {

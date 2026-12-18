@@ -10,7 +10,7 @@ export function SiteFooter() {
   return (
     <footer className="bg-mist text-[12px] leading-[1.6] text-graphite">
       <div className="wrap pb-8 pt-12">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-8 border-b border-line pb-8 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 border-b border-line pb-8 md:grid-cols-3 lg:grid-cols-5">
           {footerNav.map((group) => (
             <nav key={group.title} aria-label={group.title}>
               <h2 className="mb-2 text-[12px] font-semibold text-ink">{group.title}</h2>
