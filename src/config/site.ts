@@ -57,7 +57,7 @@ export const site = {
     accentOnDark: "#3ccaa5",
     accentOnDarkHover: "#5fd8b9",
     /** Very light tint for status pills and selected states. */
-    accentWash: "#e5f3ef",
+    accentWash: "#edf6f3",
   },
 
   /** Cal.com booking link, e.g. "thapsus/software-review". Loads only after cookie consent. */

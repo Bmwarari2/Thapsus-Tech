@@ -59,6 +59,6 @@ These are stated on the site as fact, based on your answers. Please double-check
 
 ## 9. Optional polish
 
-- [ ] **Logo:** if your designer has the original vector file, replace `public/brand/thapsus-mark.svg` and the drawing in `src/components/brand/Logo.tsx`.
+- [x] **Logo:** the Thapsus mark from Thapsus-HR's brand sheet (sage, overlapping rounded shapes), in `public/brand/`, the favicon and the social sharing image.
 - [ ] **About page story** (`src/app/about/page.tsx`): written from your brief. Personalise it if you'd like.
 - [ ] **Social sharing image** (`src/app/opengraph-image.png`): regenerate it if the headline changes.

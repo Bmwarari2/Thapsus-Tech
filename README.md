@@ -83,7 +83,11 @@ Quotes live in `src/content/testimonials.ts`. Each has an `approved` flag, and a
 
 ### Logo
 
-Vector files are in `public/brand/` (`thapsus-mark.svg`, `thapsus-mark-mono.svg`, `thapsus-mark.png`). The browser tab icon is `src/app/icon.svg` and the Apple touch icon is `src/app/apple-icon.png`. The logo used in the page itself is drawn in `src/components/brand/Logo.tsx`. If your designer has the original vector file, swap it into those places.
+The site uses the Thapsus mark from Thapsus-HR's brand sheet: the sage mark of overlapping rounded shapes. Its files are in `public/brand/`: `thapsus-mark.svg`, `thapsus-mark-small.svg` (deeper tones, for sizes under 48px) and `thapsus-mark.png`. The browser tab icon is `src/app/icon.svg` (it follows light and dark mode), the Apple touch icon is `src/app/apple-icon.png`, and the social sharing image is `src/app/opengraph-image.png`. `src/components/brand/Logo.tsx` places the mark beside the name. The logo keeps its own colours; it is never recoloured.
+
+### Font
+
+Inter (SIL OFL 1.1) is self-hosted as one subset in `public/fonts/inter-latin-wght.woff2`, with its licence beside it (`inter-OFL.txt`), and loaded with `next/font/local`. Nothing is loaded from Google Fonts.
 
 ### Social sharing image
 

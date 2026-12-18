@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import type { CSSProperties } from "react";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -9,9 +9,11 @@ import { JsonLd, organisationJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/config/site";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  axes: ["opsz"],
+// Inter (SIL OFL 1.1), self-hosted as one subset: Latin, Latin-1 Supplement, Latin Extended-A and punctuation,
+// weights 400 to 700. Its licence is beside it in public/fonts. Never loaded from Google Fonts.
+const inter = localFont({
+  src: "../../public/fonts/inter-latin-wght.woff2",
+  weight: "400 700",
   display: "swap",
   variable: "--font-inter",
 });
